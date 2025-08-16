@@ -1,0 +1,26 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-body">
+            <h2 class="text-primary">{{ student.first_name }} {{ student.last_name }}</h2>
+            <p><strong>Email:</strong> {{ student.email }}</p>
+            <p><strong>Enrollment No:</strong> {{ student.enrollment_number }}</p>
+            <p><strong>Date of Birth:</strong> {{ student.date_of_birth }}</p>
+
+            <hr>
+            <h4>📚 Courses</h4>
+            <ul>
+                {% for course in student.course_set.all %}
+                    <li>{{ course.name }} ({{ course.code }})</li>
+                {% empty %}
+                    <li class="text-muted">No courses enrolled.</li>
+                {% endfor %}
+            </ul>
+
+            <a href="{% url 'students_list' %}" class="btn btn-secondary">↩ Back</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

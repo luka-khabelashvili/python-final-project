@@ -1,0 +1,36 @@
+ 
+<div class="text-center">
+    <h1 class="mb-4">🎓 Welcome to Student Management System</h1>
+    <p class="lead">Manage students, courses and grades easily.</p>
+
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">👩‍🎓 Students</h5>
+                    <p class="card-text">View and manage all students.</p>
+                    <a href="{% url 'student_list' %}" class="btn btn-primary">Go</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">📘 Courses</h5>
+                    <p class="card-text">Browse and manage courses.</p>
+                    <a href="{% url 'course_list' %}" class="btn btn-success">Go</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">📊 Grades</h5>
+                    <p class="card-text">Check students’ scores.</p>
+                    <a href="{% url 'grade_list' %}" class="btn btn-warning">Go</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+ 
